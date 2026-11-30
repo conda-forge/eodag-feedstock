@@ -1,5 +1,5 @@
 {% set name = "eodag" %}
-{% set version = "4.11.0" %}
+{% set version = "4.12.0" %}
 
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/eodag-{{ version }}.tar.gz
-  sha256: a1679d51762ba90f352a3e574e911ffcd4a79209f5cd4108fe9596c62b123336
+  sha256: eb00da32c46febe1ea49ad1d531b1896f811d65989c26e67f82eeeb4c715df27
 
 build:
   number: 0
